@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberSec Terminal | 0XSec Research</title>
+    <meta name="description" content="Offensive security researcher and script developer. Mastering bash scripting, malware development, and reverse engineering. Download my security tools and scripts.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Matrix Rain Background -->
+    <canvas id="matrix-rain"></canvas>
+    
+    <!-- Navigation -->
+    <nav class="terminal-nav">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="prompt">$</span> 
+                <span class="terminal-text" id="logo-text"></span>
+                <span class="cursor">|</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">~/home</a></li>
+                <li><a href="#about" class="nav-link">./about</a></li>
+                <li><a href="#scripts" class="nav-link">./scripts</a></li>
+                <li><a href="#blog" class="nav-link">./blog</a></li>
+                <li><a href="#youtube" class="nav-link">./youtube</a></li>
+                <li><a href="#contact" class="nav-link">./contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="terminal-window">
+                    <div class="terminal-header">
+                        <div class="terminal-buttons">
+                            <span class="btn red"></span>
+                            <span class="btn yellow"></span>
+                            <span class="btn green"></span>
+                        </div>
+                        <div class="terminal-title">root@cybersec:~#</div>
+                    </div>
+                    <div class="terminal-body">
+                        <div class="terminal-line">
+                            <span class="prompt">root@cybersec:~$ </span>
+                            <span class="command" id="hero-command"></span>
+                            <span class="cursor">|</span>
+                        </div>
+                        <div class="terminal-output" id="hero-output">
+                            <div class="ascii-art">
+ ██████╗██╗   ██╗██████╗ ███████╗██████╗ ███████╗███████╗ ██████╗
+██╔════╝╚██╗ ██╔╝██╔══██╗██╔════╝██╔══██╗██╔════╝██╔════╝██╔════╝
+██║      ╚████╔╝ ██████╔╝█████╗  ██████╔╝███████╗█████╗  ██║     
+██║       ╚██╔╝  ██╔══██╗██╔══╝  ██╔══██╗╚════██║██╔══╝  ██║     
+╚██████╗   ██║   ██████╔╝███████╗██║  ██║███████║███████╗╚██████╗
+ ╚═════╝   ╚═╝   ╚═════╝ ╚══════╝╚═╝  ╚═╝╚══════╝╚══════╝ ╚═════╝
+                                                                   
+████████╗███████╗██████╗ ███╗   ███╗██╗███╗   ██╗ █████╗ ██╗     
+╚══██╔══╝██╔════╝██╔══██╗████╗ ████║██║████╗  ██║██╔══██╗██║     
+   ██║   █████╗  ██████╔╝██╔████╔██║██║██╔██╗ ██║███████║██║     
+   ██║   ██╔══╝  ██╔══██╗██║╚██╔╝██║██║██║╚██╗██║██╔══██║██║     
+   ██║   ███████╗██║  ██║██║ ╚═╝ ██║██║██║ ╚████║██║  ██║███████╗
+   ╚═╝   ╚══════╝╚═╝  ╚═╝╚═╝     ╚═╝╚═╝╚═╝  ╚═══╝╚═╝  ╚═╝╚══════╝
+                            </div>
+                            <div class="hero-info">
+                                <p class="green-text">[+] 0XSec Self-Taught Cybersecurity Learner & Knowledge Sharer</p>
+                                <p class="cyan-text">[*] Security Research | Scripting | Tool Development | Exploitation</p>
+                                <p class="yellow-text">[!] Learning through AI, hands-on practice, and sharing the journey</p>
+                                <div class="status-bar">
+                                    <span class="status-item">Status: <span class="green-text">Learning</span></span>
+                                    <span class="status-item">Location: <span class="cyan-text">Cyberspace</span></span>
+                                    <span class="status-item">Mode: <span class="red-text">Building & Sharing</span></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="glitch" data-text="$ cat about.txt">$ cat about.txt</h2>
+                </div>
+                <div class="content-grid">
+                    <div class="terminal-box">
+                        <div class="terminal-header">
+                            <span>about.txt</span>
+                        </div>
+                        <div class="terminal-content">
+                            <p>0XSec self-taught cybersecurity learner documenting the journey while building practical security tools. Currently preparing for OSCP and CPTS certifications through independent study, hands-on practice, and real-world application.</p>
+                            <br>
+                            <p>Passionate about self-directed learning through AI-assisted research, practical experimentation, and building tools that solve real security challenges. Believes in learning in public and sharing knowledge to help others on their self-taught cybersecurity journey.</p>
+                            <br>
+                            <p class="green-text">[+] Learning Projects:</p>
+                            <ul class="skill-list">
+                                <li>• PwnCheck GOD v2.0 - Learning Linux Post-Exploitation</li>
+                                <li>• AutoEnum Framework - Studying Network Enumeration</li>
+                                <li>• OSCP Preparation - Hands-on Penetration Testing</li>
+                                <li>• Educational Content Creation - Sharing the Journey</li>
+                                <li>• AI-Assisted Learning Methods - Modern Study Techniques</li>
+                                <li>• Open Source Contributions - Building in Public</li>
+                            </ul>
+                            <br>
+                            <p class="cyan-text">[*] Technical Arsenal:</p>
+                            <ul class="skill-list">
+                                <li>• Advanced Bash/Shell Scripting</li>
+                                <li>• Python Security Tool Development</li>
+                                <li>• Linux System Administration & Enumeration</li>
+                                <li>• Network Reconnaissance & Analysis</li>
+                                <li>• Privilege Escalation Techniques</li>
+                                <li>• AI-Assisted Security Research</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="terminal-box">
+                        <div class="terminal-header">
+                            <span>certifications.log</span>
+                        </div>
+                        <div class="terminal-content">
+                            <div class="cert-item">
+                                <span class="cyan-text">[LEARNING]</span> Self-Taught via AI & Technical Books
+                            </div>
+                            <div class="cert-item">
+                                <span class="yellow-text">[FOCUS]</span> Bash Scripting Mastery
+                            </div>
+                            <div class="cert-item">
+                                <span class="green-text">[GOAL]</span> Professional Independent Security Research
+                            </div>
+                            <div class="cert-item">
+                                <span class="red-text">[NEXT]</span> GO & C for Malware Development
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Scripts Section -->
+        <section id="scripts" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="glitch" data-text="$ ls -la scripts/">$ ls -la scripts/</h2>
+                </div>
+                <div class="scripts-grid">
+                    <div class="script-card">
+                        <div class="card-header">
+                            <i class="fas fa-terminal"></i>
+                            <h3>PwnCheck GOD v2.0</h3>
+                            <span class="language bash">Bash</span>
+                        </div>
+                        <div class="card-content">
+                            <p>OSCP-level Linux post-exploitation reconnaissance tool with stealth mode, deep scanning, and automated privilege escalation enumeration.</p>
+                            <div class="card-footer">
+                                <a href="https://github.com/codexyz1977-netizen/pwncheck-god" target="_blank" class="btn-link">View Code</a>
+                                <a href="https://raw.githubusercontent.com/codexyz1977-netizen/pwncheck-god/main/pwncheck_god.sh" target="_blank" class="btn-link">Download</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="script-card">
+                        <div class="card-header">
+                            <i class="fas fa-search"></i>
+                            <h3>AutoEnum Framework</h3>
+                            <span class="language python">Python</span>
+                        </div>
+                        <div class="card-content">
+                            <p>Professional enumeration framework for penetration testing with support for 15+ services, multiple output formats, and enterprise-level HTML reporting.</p>
+                            <div class="card-footer">
+                                <a href="https://github.com/codexyz1977-netizen/autoenum" target="_blank" class="btn-link">View Code</a>
+                                <a href="https://raw.githubusercontent.com/codexyz1977-netizen/autoenum/main/autoenum.py" target="_blank" class="btn-link">Download</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Section -->
+        <section id="blog" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="glitch" data-text="$ tail -f blog.log">$ tail -f blog.log</h2>
+                </div>
+                <div class="blog-container">
+                    <article class="blog-post">
+                        <div class="post-header">
+                            <h3>Offensive Security Starter Kit: Essential Tools & Mindset</h3>
+                            <div class="post-meta">
+                                <span class="date">2024-12-01</span>
+                                <span class="category">Beginner Guide</span>
+                            </div>
+                        </div>
+                        <p>Master these fundamental skills before diving into advanced offensive security. Linux command line, enumeration techniques, proper documentation with CherryTree, and the mindset of constant practice and learning...</p>
+                        <a href="offensive-security-starter-kit.html" class="read-more">Read More →</a>
+                    </article>
+                    
+                    <article class="blog-post">
+                        <div class="post-header">
+                            <h3>From Isolated Kid to Cybersecurity Student: My Journey</h3>
+                            <div class="post-meta">
+                                <span class="date">2024-11-15</span>
+                                <span class="category">Personal Story</span>
+                            </div>
+                        </div>
+                        <p>The pandemic changed everything. How a childhood spent in isolation, early gaming experiences, and accidental malware encounters led to discovering my passion for cybersecurity and beginning the learning journey...</p>
+                        <a href="my-cybersecurity-journey.html" class="read-more">Read More →</a>
+                    </article>
+                    
+                    <article class="blog-post">
+                        <div class="post-header">
+                            <h3>Building a Home Lab for Cybersecurity</h3>
+                            <div class="post-meta">
+                                <span class="date">2024-03-05</span>
+                                <span class="category">Lab Setup</span>
+                            </div>
+                        </div>
+                        <p>Setting up a virtual environment for safe security testing and learning...</p>
+                        <a href="building-home-lab.html" class="read-more">Read More →</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- YouTube Section -->
+        <section id="youtube" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="glitch" data-text="$ watch youtube.sh">$ watch youtube.sh</h2>
+                </div>
+                <div class="youtube-container">
+                    <div class="youtube-info">
+                        <h3>0XSec Research Channel</h3>
+                        <p>Cybersecurity education through AI-powered learning, custom tool development, and practical security tips. Learn how to leverage AI for faster skill acquisition and build your own security arsenal.</p>
+                        <div class="youtube-stats">
+                            <div class="stat">
+                                <span class="number">Growing</span>
+                                <span class="label">Community</span>
+                            </div>
+                            <div class="stat">
+                                <span class="number">Live</span>
+                                <span class="label">Channel</span>
+                            </div>
+                            <div class="stat">
+                                <span class="number">Active</span>
+                                <span class="label">Research</span>
+                            </div>
+                        </div>
+                        <a href="https://www.youtube.com/@0XSec-r3g3x" target="_blank" class="youtube-btn">
+                            <i class="fab fa-youtube"></i>
+                            Watch Channel
+                        </a>
+                    </div>
+                    <div class="latest-videos">
+                        <h4>Channel Content</h4>
+                        <div class="video-list">
+                            <div class="video-item">
+                                <div class="video-thumb">🤖</div>
+                                <div class="video-info">
+                                    <h5>AI-Powered Security Learning</h5>
+                                    <span>ChatGPT & AI for Cybersecurity</span>
+                                </div>
+                            </div>
+                            <div class="video-item">
+                                <div class="video-thumb">🔧</div>
+                                <div class="video-info">
+                                    <h5>Building Your Own Security Tools</h5>
+                                    <span>From Concept to Code</span>
+                                </div>
+                            </div>
+                            <div class="video-item">
+                                <div class="video-thumb">💡</div>
+                                <div class="video-info">
+                                    <h5>Cybersecurity Tips & Tricks</h5>
+                                    <span>Practical Knowledge Sharing</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="glitch" data-text="$ nano contact.txt">$ nano contact.txt</h2>
+                </div>
+                <div class="contact-container">
+                    <div class="contact-info">
+                        <div class="terminal-box">
+                            <div class="terminal-header">
+                                <span>contact_info.json</span>
+                            </div>
+                            <div class="terminal-content">
+                                <div class="contact-item">
+                                    <i class="fas fa-user-secret"></i>
+                                    <span>0XSec Self-Taught Learner</span>
+                                </div>
+                                <div class="contact-item">
+                                    <i class="fab fa-github"></i>
+                                    <span>github.com/codexyz1977-netizen</span>
+                                </div>
+                                <div class="contact-item">
+                                    <i class="fab fa-youtube"></i>
+                                    <span>youtube.com/@0XSec-r3g3x</span>
+                                </div>
+                                <div class="contact-item">
+                                    <i class="fas fa-download"></i>
+                                    <span>PwnCheck GOD v2.0 Available</span>
+                                </div>
+                                <div class="contact-item">
+                                    <i class="fas fa-code"></i>
+                                    <span>Open Source Contributions</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form">
+                        <form class="terminal-form">
+                            <div class="form-group">
+                                <label>$ echo "Access via GitHub only" > </label>
+                                <input type="text" value="Find my scripts and tools on GitHub" disabled>
+                            </div>
+                            <div class="form-group">
+                                <label>$ echo "collaboration" > </label>
+                                <input type="text" value="Open to collaboration on security projects" disabled>
+                            </div>
+                            <div class="form-group">
+                                <label>$ cat message.txt</label>
+                                <textarea disabled>0XSec student sharing the cybersecurity learning journey.
+Connect through GitHub projects and educational content.
+All tools built for learning and educational purposes.</textarea>
+                            </div>
+                            <button type="button" class="submit-btn" disabled style="opacity: 0.5;">$ contact_via_github.sh</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2024 0XSec Research. All tools provided for educational and research purposes.</p>
+                <p>Built with passion for offensive security and continuous learning 🔒</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

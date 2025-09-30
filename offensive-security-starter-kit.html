@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Offensive Security Starter Kit | 0XSec Research</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Matrix Rain Background -->
+    <canvas id="matrix-rain"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <span class="green-text">0XSec</span><span class="cyan-text">@terminal</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="index.html#about" class="nav-link">About</a></li>
+                <li><a href="index.html#scripts" class="nav-link">Tools</a></li>
+                <li><a href="index.html#blog" class="nav-link">Blog</a></li>
+                <li><a href="index.html#youtube" class="nav-link">YouTube</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Blog Post Section -->
+    <section class="blog-post-section">
+        <div class="container">
+            <div class="blog-post-container">
+                <div class="blog-post-header">
+                    <h1 class="blog-title glitch" data-text="Offensive Security Starter Kit">Offensive Security Starter Kit</h1>
+                    <div class="blog-meta">
+                        <span class="blog-date">December 1, 2024</span>
+                        <span class="blog-category">Beginner Guide</span>
+                        <span class="blog-author">by 0XSec</span>
+                    </div>
+                </div>
+
+                <div class="blog-content">
+                    <div class="terminal-box">
+                        <div class="terminal-header">
+                            <span>starter_guide.md</span>
+                        </div>
+                        <div class="terminal-content">
+                            <h2 class="green-text">[+] Essential Foundation Skills</h2>
+                            <p>Before diving into advanced exploitation techniques, master these fundamental skills that form the backbone of every successful penetration tester:</p>
+                            
+                            <h3 class="cyan-text">[*] 1. Linux Command Line Mastery</h3>
+                            <p>Linux is your operating system of choice for offensive security. You need to be comfortable with:</p>
+                            <ul class="skill-list">
+                                <li>• <strong>File System Navigation</strong>: ls, cd, pwd, find, locate</li>
+                                <li>• <strong>Text Processing</strong>: grep, sed, awk, cut, sort, uniq</li>
+                                <li>• <strong>Network Tools</strong>: netstat, ss, lsof, tcpdump, netcat</li>
+                                <li>• <strong>Process Management</strong>: ps, top, htop, kill, jobs, nohup</li>
+                                <li>• <strong>Permissions & Users</strong>: chmod, chown, su, sudo, id, groups</li>
+                            </ul>
+
+                            <h3 class="cyan-text">[*] 2. Bash Scripting Fundamentals</h3>
+                            <p>Automation is key to efficiency. Start with basic bash scripting:</p>
+                            <ul class="skill-list">
+                                <li>• <strong>Variables & Logic</strong>: if/else statements, loops, functions</li>
+                                <li>• <strong>Input/Output</strong>: Reading files, processing command output</li>
+                                <li>• <strong>Error Handling</strong>: Exit codes, error checking, debugging</li>
+                                <li>• <strong>Tool Integration</strong>: Chaining commands, pipes, redirects</li>
+                            </ul>
+
+                            <h3 class="yellow-text">[!] 3. Enumeration: The Foundation of Everything</h3>
+                            <p>Enumeration is 80% of penetration testing. Learn to systematically gather information:</p>
+                            
+                            <h4 class="green-text">Network Enumeration:</h4>
+                            <ul class="skill-list">
+                                <li>• <strong>Nmap Mastery</strong>: TCP/UDP scanning, service detection, NSE scripts</li>
+                                <li>• <strong>Port Analysis</strong>: Understanding common services and their vulnerabilities</li>
+                                <li>• <strong>Banner Grabbing</strong>: Identifying software versions and configurations</li>
+                            </ul>
+
+                            <h4 class="green-text">Web Application Enumeration:</h4>
+                            <ul class="skill-list">
+                                <li>• <strong>Directory Discovery</strong>: gobuster, dirb, dirsearch</li>
+                                <li>• <strong>Technology Stack</strong>: Identifying frameworks, databases, servers</li>
+                                <li>• <strong>Parameter Discovery</strong>: Finding hidden endpoints and parameters</li>
+                            </ul>
+
+                            <h4 class="green-text">System Enumeration:</h4>
+                            <ul class="skill-list">
+                                <li>• <strong>User & Group Analysis</strong>: /etc/passwd, /etc/group, user privileges</li>
+                                <li>• <strong>File System Analysis</strong>: SUID/SGID files, world-writable directories</li>
+                                <li>• <strong>Process & Service Analysis</strong>: Running services, scheduled tasks</li>
+                            </ul>
+
+                            <h3 class="cyan-text">[*] 4. Documentation with CherryTree</h3>
+                            <p>Proper documentation separates professionals from script kiddies:</p>
+                            <ul class="skill-list">
+                                <li>• <strong>Structured Note-Taking</strong>: Organize findings by host, service, vulnerability</li>
+                                <li>• <strong>Screenshot Management</strong>: Document every step with evidence</li>
+                                <li>• <strong>Command History</strong>: Keep track of all commands and their outputs</li>
+                                <li>• <strong>Methodology Tracking</strong>: Follow a consistent approach for every engagement</li>
+                            </ul>
+
+                            <h3 class="red-text">[!] 5. The Mindset: Constant Practice & Learning</h3>
+                            <p>Technical skills are only part of the equation. Develop the right mindset:</p>
+                            
+                            <h4 class="yellow-text">Daily Practice:</h4>
+                            <ul class="skill-list">
+                                <li>• <strong>HackTheBox/TryHackMe</strong>: Regular practice on realistic scenarios</li>
+                                <li>• <strong>CTF Participation</strong>: Competitive problem-solving</li>
+                                <li>• <strong>Tool Development</strong>: Build your own enumeration scripts</li>
+                                <li>• <strong>Research & Reading</strong>: Stay updated with latest vulnerabilities</li>
+                            </ul>
+
+                            <h4 class="yellow-text">Methodical Approach:</h4>
+                            <ul class="skill-list">
+                                <li>• <strong>Follow a Process</strong>: Recon → Enumeration → Exploitation → Post-Exploitation</li>
+                                <li>• <strong>Check Everything</strong>: Never assume, always verify</li>
+                                <li>• <strong>Document Everything</strong>: If it's not documented, it didn't happen</li>
+                                <li>• <strong>Learn from Failures</strong>: Every failed attempt teaches something</li>
+                            </ul>
+
+                            <h2 class="green-text">[+] Recommended Learning Path</h2>
+                            <div class="terminal-output">
+                                <div class="terminal-header">Learning Roadmap</div>
+                                <div class="terminal-body">
+                                    <span class="prompt">Week 1-2:</span> Linux basics, command line proficiency<br>
+                                    <span class="prompt">Week 3-4:</span> Bash scripting fundamentals<br>
+                                    <span class="prompt">Week 5-6:</span> Network enumeration with Nmap<br>
+                                    <span class="prompt">Week 7-8:</span> Web application enumeration<br>
+                                    <span class="prompt">Week 9-10:</span> System enumeration techniques<br>
+                                    <span class="prompt">Week 11-12:</span> Documentation and methodology<br>
+                                    <span class="prompt">Ongoing:</span> Daily practice and tool development<br>
+                                </div>
+                            </div>
+
+                            <h2 class="green-text">[+] Essential Tools to Master</h2>
+                            <ul class="skill-list">
+                                <li>• <strong>Nmap</strong>: Network discovery and security auditing</li>
+                                <li>• <strong>Gobuster/Dirb</strong>: Directory and file brute-forcing</li>
+                                <li>• <strong>Burp Suite</strong>: Web application security testing</li>
+                                <li>• <strong>Netcat</strong>: Network utility for various tasks</li>
+                                <li>• <strong>CherryTree</strong>: Note-taking and documentation</li>
+                                <li>• <strong>Custom Scripts</strong>: Your own enumeration tools</li>
+                            </ul>
+
+                            <h2 class="yellow-text">[!] Common Beginner Mistakes to Avoid</h2>
+                            <ul class="skill-list">
+                                <li>• <strong>Skipping Enumeration</strong>: Going straight to exploitation without proper recon</li>
+                                <li>• <strong>Poor Documentation</strong>: Not keeping detailed notes and evidence</li>
+                                <li>• <strong>Tool Dependency</strong>: Relying on tools without understanding fundamentals</li>
+                                <li>• <strong>Impatience</strong>: Rushing to advanced topics without solid foundations</li>
+                                <li>• <strong>Not Practicing</strong>: Learning theory without hands-on application</li>
+                            </ul>
+
+                            <h2 class="cyan-text">[*] Conclusion</h2>
+                            <p>Offensive security is a journey that requires patience, practice, and persistence. Master these foundational skills before moving to advanced exploitation techniques. Remember: the best penetration testers are not those who know the most exploits, but those who can systematically and thoroughly enumerate their targets.</p>
+                            
+                            <p class="green-text">Happy hacking, and remember: enumerate everything, document everything, and never stop learning!</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="blog-navigation">
+                    <a href="index.html#blog" class="btn-link">← Back to Blog</a>
+                    <div class="blog-share">
+                        <span>Share:</span>
+                        <a href="#" class="share-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="share-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="share-link"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="terminal-output">
+                    <span class="prompt">codexyz@kali:~$</span> echo "Stay curious, stay ethical"<br>
+                    <span class="output">Stay curious, stay ethical</span><br>
+                    <span class="prompt">codexyz@kali:~$</span> <span class="cursor"></span>
+                </div>
+                <p>&copy; 2024 0XSec Research. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
